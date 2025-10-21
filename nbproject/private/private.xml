@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Client.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Employer/ListerEmployer.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Employer/InsererEmployer.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Specialite.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Materiel/InsererMateriel.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/connection/Postgres.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Service/Report.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Employer/InsererEmployer.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/gestionsynthaxe/Convertisseur.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Client/ListerClient.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/index.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Service/ListerService.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Client/PayerFacturation.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Sexe.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Client/ListeClientFacture.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/header.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Service/Caisse.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Service/UpdateService.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Service/Caisse.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Client/ListerClient.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Service.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Client/ListeDate.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Client/Report.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Materiel/InsererMateriel.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Employer.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Client/Facturation.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/navbar.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Facture.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Service/ListerService.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Service/UpdateService.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Login.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/NiveauEtude.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Client/Facturer.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Materiel.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Client/PayerFacturation.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Societe.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/dao/Charge.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/footer.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/exception/AfficherException.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Materiel/ListerMateriel.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Materiel/ListerMateriel.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Login/Authentification.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/web/Client/Facturation.jsp</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/exception/EmployerException.java</file>
+            <file>file:/C:/Users/Mendrika/Documents/NetBeansProjects/Dentist/src/java/controlleur/Employer/ListerEmployer.java</file>
+        </group>
+    </open-files>
+</project-private>
